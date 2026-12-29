@@ -1,0 +1,86 @@
+{
+  "title": "Sums of squares for convex quartics with circle symmetry",
+  "creators": [
+    {
+      "name": "Kim, Kangsu",
+      "affiliation": "KΛRMA Research",
+      "orcid": "0009-0003-3133-8151"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "description": "A study of convex circle-invariant quartics, with a real sum of squares theorem for negative index at most two, a Hermitian sum of squares theorem for index at most three in complex dimension five, symmetry criteria and exact certificates.",
+  "keywords": [
+    "convex quartics",
+    "sums of squares",
+    "Hermitian matrices",
+    "positive maps",
+    "Schmidt number"
+  ],
+  "language": "eng",
+  "publication_date": "2026-12-29",
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:0910.0656",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:1909.07546",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2612.18636",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:1111.4587",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1007/bf02391860",
+      "scheme": "doi",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.1016/0034-4877(76)90038-0",
+      "scheme": "doi",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2609.11849",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2612.20617",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2501.04786",
+      "scheme": "arxiv",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.5281/zenodo.25673474",
+      "scheme": "doi",
+      "relation": "cites"
+    },
+    {
+      "identifier": "10.5281/zenodo.25735041",
+      "scheme": "doi",
+      "relation": "cites"
+    },
+    {
+      "identifier": "arXiv:2402.12966",
+      "scheme": "arxiv",
+      "relation": "cites"
+    }
+  ],
+  "license": "MIT"
+}

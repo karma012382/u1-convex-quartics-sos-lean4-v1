@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: Please cite this software and its accompanying paper when using the results or certificates.
+title: Sums of squares for convex quartics with circle symmetry
+type: software
+authors:
+  - family-names: Kim
+    given-names: Kangsu
+    affiliation: "KΛRMA Research"
+    orcid: "https://orcid.org/0009-0003-3133-8151"
+    email: "KARMA082@proton.me"
+version: 1.0.0
+date-released: '2026-12-29'
+license: MIT
+abstract: 'A study of convex circle-invariant quartics, with a real sum of squares theorem for negative index at most two, a Hermitian sum of squares theorem for index at most three in complex dimension five, symmetry criteria and exact certificates. The archive includes an exact Python verifier, integer certificates and Lean 4 sources.
+
+
+  AI-Assistance Disclosure
+
+
+  Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, Lean 4 formalization, and drafting. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content.'
