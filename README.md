@@ -38,7 +38,7 @@ Use Lean 4.35.0 with an existing Mathlib v4.35.0 installation at commit `56a0058
 lake -d "$MATHLIB" env python -I -B -X utf8 "$PWD/replay_lean.py"
 ```
 
-The runner uses a temporary directory, builds in dependency order and runs leanchecker on each module. Add `--nanoda` when leanexport and nanoda_bin are on PATH. The runner exports the declarations named by the axiom queries and uses an empty axiom list for Arithmetic and AxisNumbers. All other modules permit only `propext`, `Classical.choice` and `Quot.sound`. The grade C files are Arithmetic, AxisNumbers and Shield. Appendix B specifies the assumptions and the scope of formal verification.
+The runner uses a temporary directory, builds in dependency order and runs leanchecker on each module. Add `--nanoda` when leanexport and nanoda_bin are on PATH. The runner exports the declarations named by the axiom queries and uses an empty axiom list for Arithmetic and AxisNumbers. All other modules permit only `propext`, `Classical.choice` and `Quot.sound`. The arithmetic modules are Arithmetic, AxisNumbers and Shield. Appendix B specifies the assumptions and the scope of formal verification.
 
 ## Typesetting
 
