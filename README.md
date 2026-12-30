@@ -44,3 +44,7 @@ The runner uses a temporary directory, builds in dependency order and runs leanc
 
 Use pdfLaTeX with Latin Modern, AMS packages, microtype, upquote, geometry, graphicx, xcolor, booktabs, fancyhdr and hyperref. Compile `MANUSCRIPT.tex` with `pdflatex -no-shell-escape -halt-on-error` until the bookmarks resolve.
 
+## Contact
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
+
