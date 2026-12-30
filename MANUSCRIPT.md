@@ -2,7 +2,7 @@
 
 Kangsu Kim · KΛRMA Research · ORCID [0009-0003-3133-8151](https://orcid.org/0009-0003-3133-8151) · [KARMA082@proton.me](mailto:KARMA082@proton.me)
 
-Version 1.0.0 | 29 December 2026
+Version 1.0.1 | 30 December 2026
 
 ## Abstract
 
@@ -329,7 +329,7 @@ where $`(c_1,c_2)=(1,3)`$. The matrix norms contribute forty squares. The code c
 1-\frac{1}{\sqrt5 L_*},\qquad L_*=\frac{3\sqrt5+2\sqrt7+1}{12}.
 ```
 
-The bound rounds to $`0.5871781318`$. Optimality is confined to these tests.
+The bound rounds to $`0.5871781318`$.
 
 **Proof 14.** Average under signs, shifts and conjugation. Even index multiplicities leave 35 entries among 225 in the symmetric monomial matrix. Shifts and conjugation leave the five coefficients of Definition 3. Balance reads $`a+b_1+b_2=3`$. The divided Hessian tests have coefficient rows, up to positive factors,
 
@@ -359,7 +359,7 @@ The minima are at $`x=(\sqrt5-1)/2`$, $`y=(\sqrt7-1)/2`$ by completing squares. 
 p=(1,1/2,(U+V)/2,-1/2,(U-V)/2).
 ```
 
-The first rows vanish, and the other rows reduce to $`3(1+x^2)-(1+2x)U`$ and $`3+2y^2-(1+2y)V`$, nonnegative squares. Rescale to balance. No assertion of global convexity of this tuple is required.
+The first rows vanish, and the other rows reduce to $`3(1+x^2)-(1+2x)U`$ and $`3+2y^2-(1+2y)V`$, nonnegative squares. Rescaling to balance gives equality in the stated tests.
 
 For integer rows scale $`A,B`$ by the fourth power of the denominator of $`t,u`$. At $`(4/5,9/10)`$ multipliers $`(1048,57,1119423)`$ on $`A,B,C`$ give $`(C_a,C_1,C_2)=(9708018,8749358,2986800)`$. For the two rank-ten states the resulting upper bounds are $`10331033/17798033`$ and $`171893143/292858543`$. At $`(11/14,10/11)`$ multipliers $`(12947,28616,825314056)`$ give $`(7224429673,6492373053,2222948112)`$. The cross product improvement in $`3C_2/C_a`$ against $`1493400/1618003`$ is $`1246868522808`$.
 
@@ -384,8 +384,6 @@ have rank fifteen and Horn values $`-1/21,-1/40`$.
 For both integer triples $`10C_a>9C_1`$ and $`35C_1>31C_a`$. Use $`m_1\ge0`$ in the first comparison and $`a\ge0`$ in the second. The bounds on $`R_{\rm bal}`$ are $`1-9C_2/(7C_a)`$ and $`1-93C_2/(80C_1)`$. The first triple yields $`6845821/11326021`$ and $`5277203/8749358`$. The second yields values below $`0.604388`$ and $`0.601968`$ respectively.
 
 ## Open cases
-
-The following questions remain open in this study.
 
 | Setting | Question |
 | --- | --- |
@@ -438,9 +436,9 @@ Polarize the other terms using $`\sum t_i=1`$. For each pair subtract free row-s
 3\sum_i b_{ii}v_i^2+\sum_{i<j}b_{ij}(8v_iv_j+4|v_iv_j|)\ge0,
 ```
 
-the averaged Hessian test above with $`|z_i|^2=|v_i|`$ and direction signs from $`v_i`$. Charge six times the worst negative coefficient on ordered entries since $`\sum b_{ij}=6`$. All pair bounds are positive. The independent 774 and 768 leaf calculations use 11610 and 11520 comparisons at $`h=0`$. The eigenvector calculation uses 890 leaves and 13350 comparisons.
+the averaged Hessian test above with $`|z_i|^2=|v_i|`$ and direction signs from $`v_i`$. Charge six times the worst negative coefficient on ordered entries since $`\sum b_{ij}=6`$. All pair bounds are positive. The separate 774 and 768 leaf calculations use 11610 and 11520 comparisons at $`h=0`$. The eigenvector calculation uses 890 leaves and 13350 comparisons.
 
-**Representation cones.** For each triple $`(x,y,s)`$ in the spin data use the necessary test $`2B(P_x,P_y)+s\mathrm{Re}\langle x^2,Wy^2\rangle\ge0`$ in monomial coordinates. Sign minus uses $`iy`$. The projection matrices are obtained by Lagrange interpolation on the Casimir spectrum. In dimension $`d`$ of the coefficient space, take all sets of $`d-1`$ rows and retain both signs of the nonzero cofactor vector whenever feasible. Full column rank ensures pointedness, and active rows at a ray have rank $`d-1`$. The counts of PPT rays, selected tests and test-cone rays are $`(4,3,3),(6,4,4),(8,6,8)`$. All pairings are nonnegative. Only the real SOS dual is used.
+**Representation cones.** For each triple $`(x,y,s)`$ in the spin data use the necessary test $`2B(P_x,P_y)+s\mathrm{Re}\langle x^2,Wy^2\rangle\ge0`$ in monomial coordinates. Sign minus uses $`iy`$. The projection matrices are obtained by Lagrange interpolation on the Casimir spectrum. In dimension $`d`$ of the coefficient space, take all sets of $`d-1`$ rows and retain both signs of the nonzero cofactor vector whenever feasible. Full column rank ensures pointedness, and active rows at a ray have rank $`d-1`$. The counts of PPT rays, selected tests and test-cone rays are $`(4,3,3),(6,4,4),(8,6,8)`$. All pairings in the real SOS dual are nonnegative.
 
 ## Appendix B. Data and formal scope
 
@@ -451,17 +449,17 @@ The nodes $`(a,b)`$ for Theorem 8 are $`(1,0),(1,1),(2,1),(3,1),(3,2),(4,1)`$ an
 \frac{160126}{14567553},\quad\frac{2269571}{1120581000},\quad\frac{146303}{2427925500}.
 ```
 
-For $`0\le s\le10`$ the weighted sum of $`a^{20-2s}b^{2s}`$ is $`46s!(10-s)!`$. The matrix file `symmetric6.txt` orders rows and columns by $`6i+j`$. The function `cover_774` replays the independent 774-leaf tree. The four Python checks replay integer certificates, coefficient comparisons and selected examples. The analytical arguments above establish the general statements.
+For $`0\le s\le10`$ the weighted sum of $`a^{20-2s}b^{2s}`$ is $`46s!(10-s)!`$. The matrix file `symmetric6.txt` orders rows and columns by $`6i+j`$. The function `cover_774` replays the separate 774-leaf tree. The four Python checks replay integer certificates, coefficient comparisons and selected examples. The analytical arguments above establish the general statements.
 
-The Lean 4.35.0 sources use at most the standard axioms of propositional extensionality, classical choice and quotient soundness. The exported entry points are listed at the end of each file. Axis formalizes the pair and row bounds, numerical radius factorization and SOS implication from a tangent inequality. The fixed point, minimax argument, rank reduction and limiting step are paper proofs. The moment and representation certificates have no Lean dependency.
+The Lean 4.35.0 sources use at most the standard axioms of propositional extensionality, classical choice and quotient soundness. The exported entry points are listed at the end of each file. Axis formalizes the pair and row bounds, numerical radius factorization and SOS implication from a tangent inequality. The fixed point, minimax argument, rank reduction and limiting step are paper proofs. Python verifies the moment and representation certificates.
 
 RealForms proves that every convex real quartic in at most five variables is a sum of squares (`RealTheory.convex_quartic_sos`, the theorem of [10]). CircleForms proves that every convex circle-invariant quartic in complex dimension at most four is a real sum of squares (`CircleTheory.convex_circle_quartic_sos`). Both support BalancedShift, including reduction at a zero. In BalancedShift, `CircleTheoryFive.convex_circle_quartic_five` proves the real SOS conclusion after the 11/125 shift. The Hermitian SOS conclusion of Theorem 5 follows from the argument in Section 5.
 
-SplitForms proves the normalized split implication conditional on the external decomposition theorem, the Pfaffian result and the scalar extremizer calculation. The uniform scalar maximum and the semidefinite extension use the paper arguments. Schmidt proves the Schmidt number and the convex pairing estimate. The PPT interval uses separate arithmetic. Grade C denotes restricted arithmetic or coefficient statements. AxisNumbers and Arithmetic use no axioms. Shield checks integer second differences and implications of cuts, including a conditional second-state inequality, within the standard axiom allowance.
+SplitForms proves the normalized split implication conditional on the external decomposition theorem, the Pfaffian result and the scalar extremizer calculation. The uniform scalar maximum and the semidefinite extension use the paper arguments. Schmidt proves the Schmidt number and the convex pairing estimate. The PPT interval uses separate arithmetic. AxisNumbers and Arithmetic use no axioms. Shield checks integer second differences and implications of cuts, including a conditional second-state inequality, within the standard axiom allowance.
 
-Run the verifier with the command `python -I -B -X utf8 verify.py`. The option `--force-fail` changes certificate data in memory. Each of the four checks must detect a change. The output field `'EXIT=1'` identifies this negative control.
+Run `python -I -B -X utf8 verify.py` to check the certificates. With `--force-fail`, the four checks detect altered data in memory and the program returns status 1.
 
-On 29 December 2026 we searched arXiv, GitHub repositories and open pull requests, Zenodo and DataCite for U(1)-invariant convex quartics and Hermitian sums of squares and found no prior publication establishing the negative index results of Theorems 1 and 2.
+To our knowledge, the negative-index results of Theorems 1 and 2 are new.
 
 ## References
 

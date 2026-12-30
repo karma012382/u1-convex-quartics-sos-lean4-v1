@@ -2,13 +2,13 @@
 
 Kangsu Kim · KΛRMA Research · ORCID [0009-0003-3133-8151](https://orcid.org/0009-0003-3133-8151) · [KARMA082@proton.me](mailto:KARMA082@proton.me)
 
-Version 1.0.0 | 29 December 2026
-
-Read the [paper](MANUSCRIPT.pdf) or its [Markdown edition](MANUSCRIPT.md). The [TeX source](MANUSCRIPT.tex) contains the complete paper, including its disclosure and references.
+Version 1.0.1 | 30 December 2026
 
 Every convex circle-invariant quartic in complex dimension at most four is a real sum of squares (Corollary 1).
 
-Theorem 1 gives real sums of squares for negative index at most two in every finite complex dimension. Theorem 2 gives squares of Hermitian quadratics for negative index at most three in complex dimension five. Theorem 3 concerns the irreducible symmetric powers of the defining representation in dimensions five through seven and concludes real SOS. The paper distinguishes these conclusions from bounds on particular Gram representations.
+Theorem 1 gives real sums of squares for negative index at most two in every finite complex dimension. Theorem 2 gives squares of Hermitian quadratics for negative index at most three in complex dimension five. Theorem 3 concerns the irreducible symmetric powers of the defining representation in dimensions five through seven and concludes real SOS.
+
+Read the [paper](MANUSCRIPT.pdf) or its [Markdown edition](MANUSCRIPT.md). The [TeX source](MANUSCRIPT.tex) contains the complete paper, including its disclosure and references.
 
 ## Reproduce the calculations
 
@@ -23,7 +23,7 @@ The first run should print `FloatOps=0 AstDiv=0 BAD=0` and exit with status 0. T
 
 | File | What it checks |
 | --- | --- |
-| [axis.py](checks/axis.py) | Row and factor identities, the block example and the independent 774-leaf bound |
+| [axis.py](checks/axis.py) | Row and factor identities, the block example and the separate 774-leaf bound |
 | [moment.py](checks/moment.py) | Simplex covers for dimensions five, six and seven, radial and eigenvector bounds, and representation cones |
 | [blocks.py](checks/blocks.py) | Split forms, balanced shift, scalar optimum at the extremizer, skew matrices, the [integer matrix](symmetric6.txt) and its partial transpose |
 | [cycle.py](checks/cycle.py) | Zonal and real sphere calculations, cyclic states, the Hessian identity, fixed-phase tests and three-mode inequalities |
@@ -42,5 +42,5 @@ The runner uses a temporary directory, builds in dependency order and runs leanc
 
 ## Typesetting
 
-Use pdfLaTeX with Latin Modern, AMS packages, microtype, upquote, geometry, graphicx, xcolor, booktabs, fancyhdr and hyperref. Run `pdflatex -no-shell-escape -halt-on-error MANUSCRIPT.tex` twice in a working copy for bookmarks. A further pass checks byte stability on the same installation. The manifest describes the distributed files.
+Use pdfLaTeX with Latin Modern, AMS packages, microtype, upquote, geometry, graphicx, xcolor, booktabs, fancyhdr and hyperref. Compile `MANUSCRIPT.tex` with `pdflatex -no-shell-escape -halt-on-error` until the bookmarks resolve.
 

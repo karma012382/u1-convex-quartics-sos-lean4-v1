@@ -9,8 +9,8 @@
   ],
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "1.0.0",
-  "description": "Every convex circle-invariant quartic in complex dimension at most four is a real sum of squares. We prove real SOS for negative index at most two in every dimension and Hermitian SOS for index at most three in complex dimension five, with symmetry criteria and exact certificates.",
+  "version": "1.0.1",
+  "description": "Every convex circle-invariant quartic in complex dimension at most four is a real sum of squares. We prove real SOS for negative index at most two in every finite dimension and Hermitian SOS for index at most three in complex dimension five. We also give symmetry criteria and exact certificates.",
   "keywords": [
     "convex quartics",
     "sums of squares",
@@ -19,7 +19,7 @@
     "Schmidt number"
   ],
   "language": "eng",
-  "publication_date": "2026-12-29",
+  "publication_date": "2026-12-30",
   "related_identifiers": [
     {
       "identifier": "arXiv:0910.0656",
