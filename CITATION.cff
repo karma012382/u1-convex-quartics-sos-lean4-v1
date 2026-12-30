@@ -11,7 +11,7 @@ authors:
 version: 1.0.0
 date-released: '2026-12-29'
 license: MIT
-abstract: 'A study of convex circle-invariant quartics, with a real sum of squares theorem for negative index at most two, a Hermitian sum of squares theorem for index at most three in complex dimension five, symmetry criteria and exact certificates. The archive includes an exact Python verifier, integer certificates and Lean 4 sources.
+abstract: 'Every convex circle-invariant quartic in complex dimension at most four is a real sum of squares. We prove real SOS for negative index at most two in every dimension and Hermitian SOS for index at most three in complex dimension five, with symmetry criteria and exact certificates. The archive includes an exact Python verifier, integer certificates and Lean 4 sources.
 
 
   AI-Assistance Disclosure
