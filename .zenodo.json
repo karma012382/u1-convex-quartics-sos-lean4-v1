@@ -10,7 +10,7 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "version": "1.0.0",
-  "description": "A study of convex circle-invariant quartics, with a real sum of squares theorem for negative index at most two, a Hermitian sum of squares theorem for index at most three in complex dimension five, symmetry criteria and exact certificates.",
+  "description": "Every convex circle-invariant quartic in complex dimension at most four is a real sum of squares. We prove real SOS for negative index at most two in every dimension and Hermitian SOS for index at most three in complex dimension five, with symmetry criteria and exact certificates.",
   "keywords": [
     "convex quartics",
     "sums of squares",
